@@ -1,0 +1,789 @@
+0	<h2><img src="{}">Paused</h2> <div class="pmenu"> <span class="btn pri" data-a="closemodal">Resume</span> <span class="btn" data-a="settings">Settings</span> <span class="btn" data-a="help">Help</span> <span class="btn" data-a="save">Save</span> <span class="btn" data-a="expGame">Back up to file</span> <span class="btn" data-a="totitle">Title screen</span> {} </div>
+1	<span class="btn red" data-a="quitGame">Quit game</span>
+2	Move up
+3	Move down
+4	Move left
+5	Move right
+6	Rotate
+7	Pick up / put down building
+8	Pick up items from belt
+9	Open / close panel
+10	Map
+11	Stats
+12	Achievements
+13	Decorate
+14	<h2><img src="{}">Settings</h2> <div class="sec" style="margin-top:0">Sound</div>{}{}{} <div class="sec">Display</div><div class="row"><span style="width:80px">Fullscreen</span>{}{}</div> <div class="sec">Language (the game saves and restarts)</div><div class="row">{}{}</div> <div class="sec">Autosave</div><div class="row">{}{}{}{}</div> <div class="sec">Controls (press Change, then the key you want)</div><div class="keys">
+15	Master
+16	Effects
+17	Music
+18	On
+19	Off
+20	한국어
+21	30 sec
+22	1 min
+23	3 min
+24	Press a key
+25	Change
+26	</div><div class="row"><span class="btn sm" data-a="resetKeys">Reset controls</span><span class="muted" style="font-size:11px">Arrow keys, Ctrl+Z and ESC always work</span></div> <div class="row" style="justify-content:flex-end"><span class="btn" data-a="backPause">Back</span></div>
+27	Wood
+28	Logs from chopped trees. Saw them into planks, or burn them as fuel in furnaces and generators.
+29	Stone
+30	Stone mined from rocks. Used to build furnaces, and baked into bricks.
+31	Coal
+32	The most basic fuel. Burn it in stone furnaces and coal generators.
+33	Iron ore
+34	Smelt it in a furnace to get iron plates.
+35	Copper ore
+36	Smelt it in a furnace to get copper plates.
+37	Sand
+38	Can be refined into silicon in a steel furnace.
+39	Bauxite
+40	Aluminum ore. Needs a steel furnace to smelt.
+41	Raw diamond
+42	A rare gem ore. Only electric drills can mine it automatically. Polished in an advanced furnace.
+43	Raw emerald
+44	Oil barrel
+45	Crude oil pumped up by a pumpjack on an oil field. A refinery turns it into plastic.
+46	Iron plate
+47	The most common metal. Goes into gears, buildings and circuits.
+48	Copper plate
+49	A highly conductive metal. Used for copper wire and power poles.
+50	Brick
+51	Baked from 2 stone. The backbone of advanced buildings.
+52	Aluminum plate
+53	Light, strong metal. Used in mid-tier machines and advanced parts.
+54	Silicon
+55	Refined sand for semiconductors. The raw material for wafers.
+56	Diamond
+57	A polished diamond. Used in advanced processors and sells for a lot.
+58	Emerald
+59	A polished emerald. Used in advanced processors and sells for a lot.
+60	Plastic
+61	Made from oil and coal. Used to package chips and in precision machines.
+62	Plank
+63	Boards sawn from wood. Used for sticks, chests and circuit boards.
+64	Stick
+65	Split from planks. Used for power poles and tree farms.
+66	Gear
+67	A machine part made from 2 iron plates. Goes into almost every machine.
+68	Copper wire
+69	Wire drawn from copper plates. The basis of all electronics.
+70	Circuit board
+71	A plank with copper wiring. The base for electronic circuits.
+72	Electronic circuit
+73	A board with components on it. Can only be made in an assembler.
+74	Silicon wafer
+75	A thin disc of silicon. The core material of semiconductor chips.
+76	Semiconductor chip
+77	The factory's goal! Made in a precision assembler from wafers, circuits, copper wire and plastic.
+78	Advanced processor
+79	A top-tier part: semiconductor chips plus diamond and emerald. Sells for a fortune.
+80	Glass
+81	Melted sand. Used in displays, camera lenses and car windows.
+82	Steel
+83	3 iron plates hardened in a steel furnace. The frame of motors and robots.
+84	Battery
+85	A rechargeable cell of copper, aluminum and plastic. Every portable gadget needs one.
+86	Speaker
+87	Makes sound. Used in radios, TVs and game consoles.
+88	Motor
+89	Spins with electricity. Moves everything from fans to robots and electric cars.
+90	Case
+91	An electronics shell made of aluminum and plastic.
+92	Display
+93	A screen of circuits on glass. The face of TVs, phones and computers.
+94	Camera module
+95	A tiny camera with a lens and an image sensor (a chip). The eyes of phones and robots.
+96	Memory (RAM)
+97	Chips mounted on a board. Essential for computers and laptops.
+98	Calculator
+99	Your first electronic product! A simple battery-powered calculator.
+100	Radio
+101	A radio that plays broadcasts through circuits and a speaker.
+102	Fan
+103	A fan with motor-driven blades. Also used as a computer cooler.
+104	A television with a big display and speakers.
+105	Game console
+106	A handheld console powered by two semiconductor chips.
+107	Smartphone
+108	A screen, chip, battery and camera packed into a palm-sized case.
+109	Computer
+110	A desktop computer with memory, chips, a cooler and a monitor.
+111	Laptop
+112	A portable computer with an advanced processor.
+113	Robot
+114	A robot that moves with motors and thinks with a processor. It has camera eyes.
+115	Electric car
+116	An electric car driven by motors, batteries and a computer. The pride of your factory.
+117	Satellite
+118	A satellite with a laptop-class brain and solar wafers. Your factory's masterpiece!
+119	Conveyor belt
+120	Underground belt
+121	Fast belt
+122	Express belt
+123	Provider chest
+124	Requester chest
+125	Drone port
+126	Drill
+127	Electric drill
+128	Stone furnace
+129	Steel furnace
+130	Advanced furnace
+131	Sawmill
+132	Tree farm
+133	Assembler
+134	Precision assembler
+135	Electronics assembler
+136	Refinery
+137	Pumpjack
+138	Coal generator
+139	Power pole
+140	Solar panel
+141	Chest
+142	Splitter
+143	Sub hub
+144	Rock
+145	Coal deposit
+146	Iron deposit
+147	Copper deposit
+148	Sand patch
+149	Bauxite deposit
+150	Diamond deposit
+151	Emerald deposit
+152	Oil field
+153	Quarry
+154	Coal mine
+155	Iron mine
+156	Copper mine
+157	Sand pit
+158	Bauxite mine
+159	Diamond mine
+160	Emerald mine
+161	Carries items in the arrow's direction. Drag to lay long lines, and merge other belts in from the side.
+162	2× faster than a normal belt. Drag over existing belts to upgrade them, keeping items and direction.
+163	3× faster than a normal belt. Drag over belts to upgrade them.
+164	Drones take items from here. Fill it with belts. (Output to the front is off by default)
+165	Choose an item and amount, and drones bring it from provider chests. It outputs to the belt or machine in front.
+166	Home to 4 drones. They fly items from provider chests to requester chests within 30 tiles. Needs power.
+167	Decoration
+168	Decorates your factory. You get the money back when you remove it.
+169	A tunnel for when belts cross. Place an entrance, then another one up to 4 tiles away in the same direction to make the exit. Anything can sit on top in between.
+170	Place it on a resource to mine 1 every 2 seconds and send it in the arrow's direction. No power needed. (Can't mine diamond or emerald)
+171	A fast drill that runs on power. Can also mine diamond and emerald.
+172	Burns coal or wood to smelt iron and copper. Also bakes bricks from 2 stone.
+173	An electric furnace. Basic smelting is 1.5× faster, and it makes aluminum from bauxite and silicon from sand.
+174	A top-tier electric furnace. All smelting is 2× faster, and it polishes raw diamonds and emeralds.
+175	Automatically turns 1 wood into 2 planks.
+176	Grows saplings into 1 wood every 6 seconds. An endless source of wood.
+177	Choose a recipe to combine several ingredients. Belts can feed it from any side. Needs power.
+178	Assembles semiconductor-grade parts (wafers, chips, processors). Needs power.
+179	Builds finished products like calculators, phones, computers and robots from parts. Takes up to 5 ingredients. Needs power.
+180	1 oil + 1 coal → 2 plastic. Needs power.
+181	Place it on an oil field to pump an oil barrel every 3 seconds. Needs power.
+182	Burns coal or wood to make 120W. Connect it to a nearby power pole.
+183	Powers buildings in the surrounding 5×5 area. Poles within 7 tiles connect automatically.
+184	Makes 30W constantly, with no fuel.
+185	Stores up to 200 items. Fill it by belt or by hand. If a belt is in front of the arrow, it sends items out that way.
+186	Sends incoming items out the front, right and left in turn. Set a filter per output to send only that item that way; everything else uses the unfiltered outputs.
+187	A 2×2 hub terminal built from semiconductors. Items that come in by belt go straight to the main hub storage. Connect far-away lines here as your factory grows.
+188	Hub
+189	Items that come in by belt pile up in the hub storage. Take them out or sell them in the [Hub] tab.
+190	Worker
+191	A hard-working boss in a yellow hard hat.
+192	Engineer
+193	White hard hat and orange overalls.
+194	Miner
+195	A red helmet with a headlamp.
+196	Farmer
+197	A straw hat and green dungarees.
+198	Scientist
+199	A white lab coat and round glasses.
+200	CEO
+201	The suit of a boss who delivered 20 semiconductor chips.
+202	Only bosses who built 5 robots can wear this.
+203	Astronaut
+204	The legendary boss who launched a satellite.
+205	Golden boss
+206	Shiny overalls for a boss swimming in money.
+207	Basic automation
+208	Drill · Conveyor belt
+209	Woodworking
+210	Sawmill · Tree farm (endless wood)
+211	Copper processing
+212	Copper wire · Circuit board
+213	Electricity
+214	Coal generator · Power pole
+215	Automated assembly
+216	Assembler (needs power)
+217	Electronics
+218	Electronic circuit · Splitter · Electric drill
+219	Steel smelting
+220	Steel furnace · Bauxite → Aluminum
+221	Silicon refining
+222	Sand → Silicon in a steel furnace
+223	Petrochemistry
+224	Pumpjack · Refinery · Plastic
+225	Advanced smelting
+226	Advanced furnace · Diamond · Emerald polishing
+227	Semiconductor fab
+228	Precision assembler · Silicon wafer · Semiconductor chip
+229	Solar power
+230	Solar panel (fuel-free power)
+231	Top-tier part made with diamond and emerald
+232	Glassmaking
+233	Sand ×2 → Glass in a stone furnace
+234	Iron plate ×3 → Steel in a steel furnace
+235	Make batteries in the assembler
+236	Electronics factory
+237	Electronics assembler · First product: calculator
+238	Audio
+239	Speaker · Case · Radio
+240	Motor · Fan
+241	Make displays in the precision assembler
+242	Assemble TVs
+243	Assemble handheld consoles
+244	Camera module · Smartphone
+245	Memory (RAM) · Desktop computer
+246	Assemble laptops
+247	Assemble robots
+248	Assemble electric cars
+249	Your factory's masterpiece
+250	Fast logistics
+251	Fast belt (2× speed)
+252	Express logistics
+253	Express belt (3× speed)
+254	Logistics drones
+255	Drone port · Provider chest · Requester chest (delivery without belts)
+256	Concrete
+257	Wood floor
+258	White tile
+259	Checker tile
+260	Brick floor
+261	Gravel path
+262	Street lamp
+263	Fence
+264	Press R to change direction
+265	Flower bed
+266	Flower pot
+267	Bench
+268	Decorative tree
+269	Flag
+270	Sign
+271	Click it to write text
+272	Fountain
+273	Golden statue
+274	First dig
+275	Gather a resource for the first time
+276	Rookie miner
+277	Bare-handed master
+278	Gather 500 resources by hand
+279	Light the fire
+280	Place a furnace
+281	Blacksmith
+282	Automation begins
+283	Place a drill
+284	Automation novice
+285	Belt technician
+286	Lay 100 belts
+287	Conveyor master
+288	Lay 1,000 belts
+289	Researcher
+290	Finish 5 research projects
+291	Doctor
+292	Finish all research
+293	Doctor of Factories
+294	Merchant
+295	Earn 10,000 G in total
+296	Millionaire
+297	Earn 1,000,000 G in total
+298	Tycoon
+299	Earn 100,000,000 G in total
+300	Business magnate
+301	Landowner
+302	Own 10 plots of land
+303	Lord
+304	Own 30 plots of land
+305	Master of timing
+306	Sell 50 items on sale
+307	Delivery king
+308	Deliver 10,000 items to the hub
+309	Power king
+310	Build 5 coal generators
+311	Chip artisan
+312	Deliver a semiconductor chip
+313	Mobile revolutionary
+314	Deliver a smartphone
+315	Roboticist
+316	Deliver a robot
+317	Space pioneer
+318	Deliver a satellite
+319	Lord of the skies
+320	Build a drone port
+321	Interior designer
+322	Place 50 decorations and floors
+323	Factory addict
+324	Play for 1 hour
+325	Factory addict
+326	Resources
+327	Materials
+328	Parts
+329	Products
+330	Belt speed
+331	Belts get 25% faster per level
+332	Mining speed
+333	Drills, pumps, farms and hand gathering get 25% faster per level
+334	Crafting speed
+335	All machines, furnaces and hand crafting get 25% faster per level
+336	Reach
+337	+1 tile of reach
+338	Walk speed
+339	Walk 15% faster per level
+340	Salesmanship
+341	All sale prices rise 10% per level
+342	Floor eraser
+343	 floor
+344	That's off the map
+345	That's not your land
+346	There's already a building here
+347	You can't build where you're standing
+348	Too far away
+349	Place it on a deposit or a tree
+350	You need an electric drill
+351	Place it on an oil field
+352	Underground belt connected!
+353	Entrance placed. Place another one in the same direction within {} tiles to make the exit
+354	No {} left
+355	No {} left. Craft one in the [Craft] tab
+356	Not enough money
+357	Too far away. Get closer
+358	Not enough materials (hub storage + inventory)
+359	Research started: {}
+360	{} level {}!
+361	You bought new land!
+362	Not enough materials
+363	Research complete: {}
+364	Nothing to undo
+365	Undone ({})
+366	Can't undo (the spot is blocked or materials are missing)
+367	Sale! {} sells for ×{}
+368	<div class="ah">Achievement unlocked!</div><b>{}</b><div class="muted">{}</div> <div>Title <b class="money">[{}]</b>{}</div>
+369	 · Reward {} G
+370	You've arrived
+371	{} G
+372	Click to buy
+373	<span class="muted">Empty</span>
+374	{}m{}
+375	s
+376	{}s
+377	Close
+378	Stone
+379	Steel
+380	Advanced
+381	Pumpjack (oil field)
+382	Gather by hand · Electric drill
+383	Gather by hand · Drill
+384	{} furnace or better
+385	Hand craft
+386	Unlocked by <b>{}</b> research.
+387	You don't know this item yet.
+388	<span class="muted" style="margin-left:auto;font-weight:normal">Have {}</span>
+389	<div class="muted">Sells for {}<span class="money">{} G</span></div>
+390	<div class="muted">Uses {}W of power</div>
+391	<div class="muted">Generates {}W</div>
+392	<div class="muted">Can be used as fuel</div>
+393	<div class="sec">How to get</div>
+394	 · {}s
+395	<span class="warn" style="font-size:11px">(needs {} research)</span>
+396	<div class="sec">Used in</div><div class="grid">{}</div>
+397	<div class="hrow">{}<span class="money">{}{} G</span>
+398	<span class="hbtns"><span class="btn sm" data-a="map" title="Map (M)">Map</span><span class="btn sm" data-a="stats" title="Stats (T)">Stats</span> <span class="btn sm" data-a="achs" title="Achievements (Y)">Goals</span><span class="btn sm" data-a="decos" title="Decorate (B)">Decor</span></span></div>
+399	<span class="deal">{} Sale <b>{} ×{}</b> <span class="muted">{}</span></span>
+400	<div class="row">{}<span class="btn sm" data-a="toHub" data-k="{}">Send to hub</span>
+401	<span class="btn sm pri" data-a="sellInv" data-k="{}">Sell</span>
+402	<div class="row"><span class="btn sm" data-a="hot" data-k="{}">Hold it</span></div>
+403	<div class="sec">Resources · Parts (click for details)</div><div class="grid">{}</div>
+404	<span class="muted">Nothing yet. Hold the mouse on a resource to gather it.</span>
+405	<div class="sec">Buildings</div><div class="grid">{}</div>
+406	<span class="muted">None</span>
+407	Buildings
+408	<div class="row" style="margin-top:0"><b>Item encyclopedia</b><span class="muted" style="margin-left:auto">Found {} / {}</span></div> <div class="bar"><i style="width:{}%"></i></div> <p class="muted" style="font-size:11px;margin:4px 0">Click an item for its description, how to get it, and where it's used. <b>???</b> items unlock through research.</p>
+409	<div class="sec">Crafting queue (click to cancel)</div><div class="queue">{}</div>
+410	<span class="muted" style="font-size:11px">Empty</span>
+411	<div class="sec">Hand crafting (materials come from your inventory)</div>
+412	<div class="card">{}<div class="name">{}<br><span class="muted">{}s</span></div> <span class="arrow">&lt;</span>{} <div class="btns"><span class="btn sm {}" data-a="craft" data-k="{}" data-n="1">+1</span><span class="btn sm {}" data-a="craft" data-k="{}" data-n="5">+5</span></div></div>
+413	<p class="muted" style="font-size:11px">{} locked recipes unlock through research.</p>
+414	<div class="row" style="margin-top:0"><span class="money" style="font-size:14px">{} {} G</span> <span class="btn sm" style="margin-left:auto" data-a="depositAll">Put all resources in</span></div> {} <p class="muted" style="font-size:11px;margin:4px 0 8px;line-height:1.5">Items that reach the hub by belt pile up here. Choose an amount to take out or sell. Turn on <b>Auto-sell</b> to sell items as soon as they arrive.</p>
+415	<div class="row" style="margin:4px 0;color:#c46a24">{} <b>Sale {} ×{}</b><span class="muted" style="margin-left:auto">{} left</span></div>
+416	<div class="muted">The hub storage is empty. Try connecting a belt to the hub.</div>
+417	<div class="card" {}>{}<div class="name">{}<br><span class="muted">{} G each</span>{}</div> <div class="btns">{}</div> <label style="width:100%;font-size:11px;cursor:pointer"><input type="checkbox" data-a="auto" data-k="{}" {}>Auto-sell</label></div>
+418	<br><b style="color:#c46a24">Sale ×{}</b>
+419	{}<span class="btn sm" data-a="hubTake" data-k="{}">Take</span><span class="btn sm pri" data-a="hubSell" data-k="{}">Sell</span>
+420	<div class="row"><span class="btn sm" data-a="hubTakeAll">Take all ({})</span> <span class="btn sm pri" data-a="sellAll">Sell all ({} G)</span></div>
+421	<p class="muted" style="font-size:11px;margin-top:0;line-height:1.5">Research costs money and materials (taken from hub storage first, then your inventory) and finishes after some time. One project at a time.</p>
+422	Done
+423	Researching
+424	Locked
+425	<div class="row" style="margin:2px 0 6px"><span class="lbl">Unlocks</span>{}</div>
+426	<div class="bar blue"><i style="width:{}%"></i></div><div class="muted" style="font-size:11px">Time left {}</div>
+427	<span class="btn sm {}" style="margin-left:auto" data-a="research" data-k="{}">Research</span>
+428	<p style="margin:4px 0 0">Requires: {}</p>
+429	<div class="row" style="margin-top:0"><span class="money" style="font-size:14px">{} {} G</span></div>
+430	<div class="res"><h4>{} {}<span class="tag">Level {} / {}</span></h4><p>{}</p> <div class="row"><div class="pips">{}</div> {}</div></div>
+431	<span class="muted" style="margin-left:auto">Max</span>
+432	<span class="btn sm {}" style="margin-left:auto" data-a="upg" data-k="{}">{} G</span>
+433	<div class="res"><h4>{} Expand territory<span class="tag">{} plots owned</span></h4> <p>Click the signs on the dark land to buy it. New land has mines (endless resources) and rare deposits.</p> <div class="row"><span class="muted">Next plot</span><span class="money" style="margin-left:auto">{}{} G</span></div></div>
+434	Put a <b>drill</b> on a deposit and connect it to the hub with <b>conveyor belts</b>.
+435	Sell what piles up in the hub in the <b>[Hub]</b> tab, then speed up your factory with <b>[Upgrades]</b>.
+436	Deposits <b>run out!</b> Click the signs on dark land to expand, and claim the <b>mines</b> (endless) with wooden posts around them.
+437	Start
+438	<b>Welcome, boss!</b><br>Your goal: start from a single tree chopped by hand and work your way up to <b>chips → smartphones → satellites</b>.<br>I'll walk you through the first 30 minutes step by step.
+439	Next
+440	<b>The screen</b><br>· Top left: this <b>guide</b> (what to do and progress)<br>· Top center: <b>money</b> and the map, stats, goals and decor buttons<br>· Right: the Inventory, Craft, Hub, Research, Upgrades and Encyclopedia <b>panel</b> (<kbd>E</kbd> to hide)<br>· Bottom: building <b>hotbar</b> · Bottom left: <b>minimap</b>
+441	Move your character with <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> (or the arrow keys) to <b>the tile the yellow arrow points at</b>.
+442	Scroll the mouse <b>wheel</b> to zoom in and out. Zooming out makes nearby resources easier to find.
+443	Got it
+444	<b>Reach</b><br>The <b>dotted circle</b> around your character is how far you can reach. You can only <b>gather, build, remove, and put items in or take them out</b> inside it.<br>Things out of reach get a red outline. Widen it in the [Upgrades] tab.
+445	Walk to the <b>tree</b> the arrow points at and <b>hold down</b> the mouse on it. It cracks, and wood drops into your inventory.
+446	<b>Resources run out!</b><br>Hover over a resource to see <b>how much is left</b> at the bottom left. Trees and rocks disappear when they're used up.<br><b>Mines</b> with wooden posts around them never run out. Buy that land later to claim them.
+447	Now gather stone from a grey <b>rock</b>. Stone is what furnaces are made of.
+448	Open the <b>[Inventory]</b> tab in the right panel to see what you've gathered.
+449	<b>Click an item</b> in your inventory to see its description, price and how to get it. Try the wood.
+450	The <b>[Encyclopedia]</b> tab lists every item in the game. Unknown ones show as <b>???</b> and unlock through research. Open it.
+451	In the <b>[Craft]</b> tab, press <b>+1</b> on <b>Plank</b>. 1 wood becomes 2 planks. Crafting finishes in the queue after a short time.
+452	In the <b>[Craft]</b> tab on the right, press <b>+1</b> on <b>Stone furnace</b>.
+453	Pick the <b>furnace</b> from the bar at the bottom and place it on <b>the empty ground next to the iron deposit</b> the arrow points at.<br><span class="muted">Stop placing: <kbd>Q</kbd> or <kbd>Esc</kbd></span>
+454	Mine iron ore from an <b>iron deposit</b> (rocks with peach-colored specks).
+455	Furnaces need <b>fuel</b>. Mine coal from a black <b>coal deposit</b>.
+456	<b>About fuel</b><br>A stone furnace smelts <b>4 times per coal</b> and <b>1.5 times per wood</b>. It stops when the fuel runs out, so keep it topped up.<br>Later, steel and advanced furnaces run on <b>electricity</b> instead.
+457	Walk up to the furnace and <b>click it</b>. In the info window, use <b>[Put in]</b> to add iron ore and coal, and smelting starts.
+458	In the furnace's info window, choose <b>Iron plate</b> under <b>Smelt</b>. It will only accept that ore, so mixed ores on a belt won't confuse it.
+459	1 iron ore → 1 iron plate (2s). When plates are ready, grab them with <b>[Take]</b>.
+460	Your first research needs <b>5 iron plates + 3 gears</b> (1 gear = 2 iron plates). Collect more iron plates.
+461	Make 3 <b>gears</b> in the [Craft] tab.
+462	In the <b>[Research]</b> tab, press <b>Research</b> on <b>Basic automation</b>. (30 G + materials, 15s)
+463	Researching… {} / 15s
+464	Make <b>1 drill</b> and <b>8 belts</b>.<br><span class="muted">If you're short on materials, mine and smelt more ore</span>
+465	Drill {}/1 · Belts {}/8
+466	Pick the <b>drill</b>, rotate it with <kbd>R</kbd> so the <b>white arrow points at the furnace</b>, and place it on the iron deposit next to the furnace. The drill's icon shows what it's mining.
+467	Pick <b>belts</b> and hold the mouse while dragging from <b>the tile in front of the furnace's white arrow</b> to the <b>hub</b>. Belts follow the direction you drag.
+468	<b>Belt tips</b><br>· Made a mistake? <kbd>Ctrl</kbd>+<kbd>Z</kbd> to <b>undo</b>, right-click to <b>remove</b> (you get the materials back)<br>· Press <kbd>F</kbd> over a belt to <b>pick up</b> passing items<br>· When belts cross, send one under with an <b>underground belt</b>
+469	<b>Automate the fuel too!</b><br>Put another drill on a coal deposit and run a belt into the <b>side</b> of the furnace, and fuel goes in by itself.<br>If a belt carries mixed items, a <b>splitter filter</b> can sort them.
+470	Iron plates reached the <b>hub storage</b>! Choose an amount in the <b>[Hub]</b> tab and <b>sell</b> them.
+471	<b>Sales</b><br>Sometimes a <b>sale</b> appears at the top. For a limited time, that item sells for <b>1.5–3×</b> the price. Stock up in the hub and sell during the sale!
+472	Open the <b>[Upgrades]</b> tab. Spend money there to speed up belts, mining and crafting, and to widen your reach.
+473	Press <kbd>M</kbd> or the <b>[Map]</b> button at the top to open the <b>big map</b>. Click anywhere on it to get a guide arrow there.
+474	Press <kbd>T</kbd> or the <b>[Stats]</b> button at the top to open the <b>stats window</b>. Production and income per minute show where things are stuck.
+475	Finish tutorial
+476	<b>Basics done! You're a real boss now.</b><br>· Buy land (signs on dark land) to claim <b>mines</b><br>· Research order: Wood → Copper → <b>Electricity</b> → Assembler → Semiconductors<br>· Unlock [Achievements] to earn <b>titles</b> and rewards<br>· Use [Decor] to lay floors and decorations and make your factory pretty!
+477	Tutorial complete! Now grow your factory however you like
+478	Done!
+479	<div class="g1"><img src="{}">Tutorial<span class="n">{} / {}</span></div> <div class="tip"><div class="slot ic"><img src="{}"></div><div>{}</div></div>
+480	<div class="row">{}{} <span class="btn sm" style="margin-left:auto" data-a="tutskip">Skip</span></div>
+481	<span class="btn" data-a="tutnext">Next</span>
+482	<span class="btn" data-a="tutgo">Show me</span>
+483	Research in progress… new buildings and recipes unlock when it's done.
+484	Next research: <b>{}</b> ({})
+485	Make semiconductor chips in the <b>precision assembler</b> and send them to the hub!
+486	<div class="g1"><img src="{}">All goals complete!</div><div class="tip"><div>The legendary boss who launched a satellite! Keep growing your factory.</div></div>
+487	<div class="g1"><img src="{}">Goal {}/{}: deliver {} ×{} to the hub<span class="n">{} / {}</span></div> <div class="bar"><i style="width:{}%"></i></div><div class="tip"><div>{}</div></div>
+488	<h2><img src="{}">Character skins</h2><p class="muted" style="margin:0 0 6px">Buy them with money, or unlock them by reaching big goals.</p>
+489	<span class="btn sm pri dis">Wearing</span>
+490	<span class="btn sm" data-a="skinUse" data-k="{}">Wear</span>
+491	<span class="btn sm {}" data-a="skinBuy" data-k="{}">{} G</span>
+492	<span class="muted" style="font-size:11px">Reach goal {}</span>
+493	Front
+494	<h2><img src="{}">{} output filter</h2><p class="muted" style="margin:0 0 6px">Choose the item to send out this side.</p> <div class="row"><span class="btn sm" data-a="setFilt" data-n="{}" data-k="">No filter (anything)</span></div>
+495	Cancel
+496	<h2><img src="{}">Item to request</h2><p class="muted" style="margin:0 0 6px">Drones bring this item from provider chests.</p> <div class="row"><span class="btn sm" data-a="setWant" data-k="">No request</span></div>
+497	<h2><img src="{}">Factory stats</h2> <div class="row" style="margin:0"><span>Income per minute (last 1 min)</span><b class="money" style="margin-left:auto">{} G</b></div> <div class="row" style="margin:0"><span>Income per minute (10 min average)</span><b class="money" style="margin-left:auto">{} G</b></div> <div class="chart">{}</div> <div class="muted" style="font-size:11px;display:flex"><span>10 min ago</span><span style="margin-left:auto">Now</span></div>
+498	<i style="height:{}%" title="{} G"></i>
+499	<div class="sec">{}</div><div class="muted">No records yet</div>
+500	<div class="srow">{}<span class="nm">{}</span> <span class="sbar"><i style="width:{}%"></i></span><b>{}</b><span class="muted">/min</span></div>
+501	Production per minute (last 1 min)
+502	Hub deliveries per minute (last 1 min)
+503	<div class="sec">Power</div><div class="row" style="margin:0">{} grids · {}W made / {}W used {}</div> <div class="sec">Buildings</div><div class="grid">{}</div> <p class="muted" style="font-size:11px">If production is high but deliveries are low, a belt is blocked somewhere or you need more machines.</p>
+504	<b class="warn">(Not enough power!)</b>
+505	<h2><img src="{}">Achievements · Titles <span class="muted" style="margin-left:auto;font-size:12px">{} / {}</span></h2> <p class="muted" style="margin:0 0 6px">Pick a title from an unlocked achievement to show before your name.</p><div class="achlist">
+506	<div class="slotcard {}" style="padding:5px 8px"><div class="info"><b>{}{}</b> <span class="muted">— {}</span><br> Title <b>[{}]</b>{} {}</div> <div class="btns">{}</div></div>
+507	[Locked]
+508	<span class="btn sm pri dis">Equipped</span>
+509	<span class="btn sm" data-a="setTitle" data-k="{}">Equip title</span>
+510	<div class="row"><span class="btn sm" data-a="setTitle" data-k="">Remove title</span></div>
+511	<h2><img src="{}">Map <span class="muted" style="margin-left:auto;font-size:11px">Click to set a guide · Yellow squares: mines · Cyan: hubs</span></h2> <canvas id="bigmap" width="{}" height="{}" style="width:{}px;height:{}px;cursor:crosshair;display:block"></canvas> <div class="row">{}<span class="muted" style="font-size:11px">Red dot: you · Yellow dot: destination · Dark: land you don't own yet</span></div>
+512	<span class="btn sm" data-a="clearWp">Stop guide</span>
+513	Guide started ({} tiles)
+514	<h2><img src="{}">Decorate</h2><p class="muted" style="margin:0 0 6px">Pay to place. You get the money back when you remove it. Floors can go under buildings too.</p> <div class="sec">Floors (drag to paint · right-click to erase)</div><div class="grid">
+515	<div class="deco {}" data-a="decoTool" data-k="floor:{}"><img src="{}"><span>{}</span><span class="money">{} G</span></div>
+516	<div class="deco {}" data-a="decoTool" data-k="floor:erase"><img src="{}"><span>Eraser</span><span class="muted">Refund</span></div></div> <div class="sec">Decorations</div><div class="grid">
+517	<div class="deco {}" data-a="decoTool" data-k="deco:{}" title="{}"><img src="{}"><span>{}</span><span class="money">{} G</span></div>
+518	</div><p class="muted" style="font-size:11px">Choose one, then click the map. <kbd>Q</kbd>/<kbd>Esc</kbd> to put it down.</p>
+519	<p class="desc warn">The chest is full (200 / 200)</p>
+520	<div class="sec">Put in — choose an amount ({} slots free)</div>
+521	{}<span class="btn sm pri" data-a="chestPut" data-k="{}">Put in</span>
+522	<span class="btn sm" data-a="chestPut" data-k="{}" data-n="{}">Max {}</span></div>
+523	<div class="sec">Take out</div>
+524	{}<span class="btn sm" data-a="chestTake" data-k="{}">Take</span></div>
+525	<div class="row"><span class="lbl">Prog.</span><div class="pbar"><i style="width:{}%"></i></div></div>
+526	<div class="row"><span class="lbl">Put in</span>{}</div>
+527	<div class="row"><span class="lbl">Output</span>{}{}</div>
+528	<span class="btn sm" data-a="take">Take</span>
+529	<p class="desc warn">! Not connected to power. Place a power pole nearby (within 5×5).</p>
+530	<div class="row"><span class="lbl">Power</span><div class="pbar"><i style="width:{}%;background:#fee761"></i></div><span class="muted">{}% · {}W</span></div>
+531	<div class="row"><span class="lbl">Storage</span><span>{} items</span></div><div class="row"><span class="btn pri" data-a="tab" data-k="hub">Open hub storage</span></div>
+532	<div class="row"><span class="lbl">Type</span><span>{}</span></div>
+533	Exit
+534	Entrance
+535	<div class="row"><span class="lbl">Link</span><span>Connected to the {1} {0} tiles away</span></div>
+536	<p class="desc warn">! No partner. Place another underground belt in the same direction within {} tiles.</p>
+537	<div class="row"><span class="lbl">Under</span><span>{} items moving</span></div>
+538	<div class="row"><span class="lbl">Items</span>{} {}</div> <p class="desc">Hold <kbd>F</kbd> with the mouse over a belt to keep picking up passing items.</p>
+539	<span class="btn sm" data-a="pickBelt">Pick up (F)</span>
+540	<div class="row"><span class="lbl">Res.</span>{}{}</div>
+541	<span class="warn">The resource has run out</span>
+542	Endless (mine)
+543	Left:
+544	<div class="row"><span class="lbl">Fuel</span>{}</div> <div class="row"><span class="lbl">State</span><span>{}</span></div> {}{}
+545	Generating
+546	Idle (no power demand)
+547	<span class="warn">No fuel</span>
+548	<div class="row"><span class="lbl">Grid</span><span class="muted">Supply {}W / Demand {}W</span></div>
+549	<p class="desc warn">! No power pole nearby.</p>
+550	<div class="row"><span class="lbl">Grid</span><span>Supply {}W / Demand {}W</span></div><div class="row"><span class="lbl">Links</span><span>{} buildings · {} poles</span></div>
+551	<div class="row"><span class="lbl">Output</span><span>{}W</span></div>{}
+552	<div class="sec" style="margin-top:0">Smelt (only accepts what you choose)</div><div class="row"> <span class="btn sm {}" data-a="frec" data-k="">Auto</span> {}</div>
+553	<div class="row"><span class="lbl">Fuel</span>{}<span class="muted" style="font-size:11px">{} smelts left</span></div>
+554	<div class="row"><span class="lbl">Input</span>{}</div>{}{}{}
+555	<p class="desc warn">! No fuel (coal or wood)</p>
+556	<div class="sec" style="margin-top:0">Choose a recipe</div><div class="row">{}</div>
+557	<span class="muted">No recipes unlocked</span>
+558	<div class="row"><span class="lbl">Needs</span>{}<span class="arrow">&gt;</span>{}<span class="muted">{}s</span></div>
+559	<div class="row"><span class="lbl">Drones</span><span>{} / {} resting · {}-tile range</span></div> <p class="desc"><b>Requester chests</b> in range get the items they want from <b>provider chests</b>. Each trip carries {} items.</p>
+560	<div class="row"><span class="lbl">Text</span><input class="txt" id="signText" maxlength="14" value="{}" style="flex:1"><span class="btn sm pri" data-a="signSave">Apply</span></div>
+561	<div class="row"><span class="lbl">Refund</span><span>You get {} G back when you remove it</span></div>
+562	<div class="sec" style="margin-top:0">Request (drones bring it)</div><div class="row"><span class="lbl">Item</span>{} <span class="btn sm" style="margin-left:auto" data-a="wantPick">Change</span></div> {}
+563	<div class="row"><span class="lbl">Amount</span><input class="num" type="number" min="1" max="200" value="{}" id="wantN"><span class="btn sm" data-a="wantN">Apply</span><span class="muted">keep stocked</span></div>
+564	<p class="desc" style="margin-top:0">If it's within a drone port's range, drones take the items inside.</p>
+565	<div class="row"><span class="lbl">Stored</span><div class="grid">{}</div></div> <div class="row"><span class="lbl"></span><span class="muted">{} / 200</span></div> <div class="row"><span class="lbl">Output</span><span class="btn sm {}" data-a="chestOut">{}</span></div>
+566	Output off
+567	Sending to the front
+568	<div class="row"><span class="lbl"></span>{}<span class="btn sm" data-a="chestAll">Put all resources in</span></div>
+569	<span class="btn sm" data-a="take">Take all</span>
+570	<div class="sec" style="margin-top:0">Output filters (send only the chosen item that way)</div>
+571	<div class="row"><span class="lbl">{}</span>{} <span class="btn sm" style="margin-left:auto" data-a="filtPick" data-n="{}">Change</span>{}</div>
+572	<span>{} only</span>
+573	<span class="muted">Anything (no filter)</span>
+574	<span class="btn sm" data-a="setFilt" data-n="{}" data-k="">Clear</span>
+575	<p class="desc">Items matching a filter only go out that side; everything else alternates between the unfiltered sides. If an assembler is in front, only items it can accept go in.</p>
+576	<div class="row"><span class="lbl">Buffer</span>{}</div>
+577	<p class="desc warn">Too far away. Get closer to put items in or take them out.</p>
+578	<div class="row" style="margin-top:10px"><span class="btn sm" data-a="del">Remove (right-click)</span></div>
+579	<div class="row" style="margin-top:10px"><span class="btn sm" data-a="rot">Rotate (R)</span><span class="btn sm" data-a="del">Remove (right-click)</span></div>
+580	<b>Land for sale</b> · Click to buy for {} G
+581	<span class="muted">Can't buy this land yet (start next to your land)</span>
+582	<b>{}</b> {} · <b>Q</b>/Esc to put down
+583	Painting · drag to paint · right-click to erase
+584	Placing · click/drag to place · <b>R</b> rotate
+585	<b>Underground belt ({})</b> · {} · right-click to remove
+586	The yellow dotted line is the tunnel
+587	<span style="color:#ff8a80">No partner</span>
+588	<b>Conveyor belt</b> · <b>F</b> pick up items · click: info · <b>R</b> rotate · right-click to remove
+589	<b>{}</b> · click: info · {}
+590	<b>R</b> rotate · <b>Q</b> pick the same building · right-click to remove
+591	Storage · selling
+592	<span style="color:#ffd84a">Endless (mine)</span>
+593	hold to gather
+594	pumpjack only
+595	 · <span style="color:#ff8a80">too far away</span>
+596	<span class="muted">WASD move · wheel zoom · E panel · 1–9 buildings</span>
+597	Guest (saved on this computer)
+598	Saved
+599	Save failed:
+600	Save file downloaded
+601	You can have up to {} saves. Delete one, then import.
+602	This isn't a Factory save file
+603	{} (imported)
+604	Imported the save '{}'
+605	Import failed:
+606	Couldn't load the save list:
+607	<b>How do you want to start?</b><div class="row"> <span class="btn {}" data-a="glogin">Sign in with Google</span> <span class="btn" data-a="guest">Play as guest</span></div>
+608	<div class="muted" style="font-size:11px">Google sign-in isn't set up yet (needs Firebase). Guest saves are stored on this computer.</div>
+609	<div class="warn" style="font-size:11px">Google sign-in error: {}</div>
+610	Sign out
+611	Switch account
+612	<div class="row" style="justify-content:flex-end;margin:6px 0 0"><span class="btn sm" data-a="settings">Settings · 언어</span>{}</div>
+613	<span class="btn sm red" data-a="quitGame">Quit game</span>
+614	<div class="sec">Save files ({} / {})</div>
+615	<div class="slotcard"><img src="{}" style="width:32px;height:32px"><div class="info"><b>{}</b><br> <span class="muted">{}{} G · Research {}/{} · Chips {}<br> Played {} · {}</span></div> <div class="btns"><span class="btn sm pri" data-a="loadSlot" data-k="{}">Continue</span><span class="btn sm" data-a="expSlot" data-k="{}">Export</span><span class="btn sm red" data-a="delSlot" data-k="{}">Delete</span></div></div>
+616	<div class="muted" style="margin-bottom:6px">No saves yet. Start a new game!</div>
+617	<div class="row"><input class="txt" id="newName" placeholder="New factory name" maxlength="16" style="flex:1"><span class="btn pri" data-a="newSlot">New game</span></div>
+618	<div class="muted">You can have up to {} saves. Delete one to start a new game.</div>
+619	<div class="row" style="margin-top:8px"><span class="btn sm" data-a="impSlot">Import save file</span> <span class="muted" style="font-size:11px">Restore from an exported .json file</span></div>
+620	Save not found
+621	Load failed:
+622	You can only buy land next to land you own
+623	Oil fields can only be tapped with a pumpjack
+624	<h2><img src="{}">Buy land</h2> <p>Buy this land (16×16 tiles) for <b class="money">{} G</b>?<br><span class="muted">You have {} G · Each plot costs more than the last</span></p> <div class="row"><span class="btn pri {}" data-a="buyLand" data-k="{}">Buy</span></div>
+625	My factory {}
+626	Sign-in failed:
+627	Export failed:
+628	Delete the save '{}'? This can't be undone.
+629	Guide stopped
+630	Holding {}. Click on the map
+631	Equipped the title [{}]
+632	Title removed
+633	Requesting up to {1} {0}
+634	Sign updated
+635	Now wearing the {} skin
+636	Bought the {} skin!
+637	Put {} items in the chest
+638	No resources to put in (or the chest is full)
+639	Put {1} {0} in the chest
+640	Can't put it in (the chest is full)
+641	Took out {1} {0}
+642	Picked up {}
+643	Took out {} items
+644	Sent {1} {0} to the hub
+645	Sold {1} {0} +{2} G
+646	Sold everything +{} G
+647	Put {} items in the hub
+648	No resources to put in
+649	Tutorial skipped. You can replay it from [Help]
+650	The goal is {} tiles from your character. Follow the yellow arrow
+651	<h2><img src="{}">FACTORY Help</h2> <ul> <li><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> move · <kbd>Wheel</kbd> zoom · <kbd>E</kbd> panel · <kbd>Esc</kbd> menu</li> <li>You can only gather, build, remove and move items <b>inside the dotted circle</b> around you (widen it in [Upgrades])</li> <li><b>Hold</b> on a resource to gather it. Normal deposits run out; <b>mines</b> with wooden posts around them are endless</li> <li>Pick a building from the bottom bar (<kbd>1</kbd>–<kbd>9</kbd>) → click/drag to place, <kbd>R</kbd> rotate, <kbd>Q</kbd> cancel, right-click to remove</li> <li>Output leaves in the white arrow's direction. Belts into the <b>hub</b> fill the hub storage; sell in the [Hub] tab</li> <li>Keep powered buildings inside a <b>power pole</b>'s 5×5 area, and link the poles to a <b>generator</b></li> <li>Spend money on <b>research</b>, <b>upgrades</b> and <b>land</b> (click the signs on dark land)</li> </ul> <p class="muted">Furnace tiers: Stone (iron, copper, brick) → Steel (aluminum, silicon) → Advanced (diamond, emerald)</p> <p><span class="btn" data-a="tutrestart">Restart the tutorial</span></p>
+652	<h2><img src="{}">Goal complete: {} ×{}!</h2> <p>{}</p>
+653	The next goal is to deliver <b>{} ×{}</b>. Unlock new technology in the [Research] tab!
+654	You've reached every goal. The legendary boss who built a satellite!
+655	Guide started
+656	Items
+657	Craft
+658	Tech
+659	Upgrade
+660	Book
+661	Help
+662	Skins
+663	Save
+664	Back up to file
+665	Title screen
+666	From one tree to semiconductors
+667	Click: guide · Right-click: big map
+668	This computer (save files)
+669	A satellite with a laptop-class brain and solar wafers. You can also load it on a rocket and launch it.
+670	Alloy
+671	A light, very hard metal made from steel and aluminum. The backbone of rockets and space equipment.
+672	Carbon Fiber
+673	A light, tough fiber spun from coal and plastic. Goes into drone and rocket bodies.
+674	Optical Fiber
+675	A cable of light made from glass and plastic. Sensors and AI chips send data through it as light.
+676	Sensor
+677	A sensing part made from a chip and optical fiber. Lets smartwatches, VR and rovers feel their surroundings.
+678	Battery Pack
+679	Six batteries bundled in a case for big power. Used in tablets, drones and rockets.
+680	AI Chip
+681	An AI chip linking a processor and memory with optical fiber. The brain of servers and rovers.
+682	Thruster
+683	A rocket engine made of alloy and carbon fiber. Motors push the fuel in.
+684	Quantum Core
+685	A quantum computing unit made from AI chips and gems. The heart of the space station.
+686	Smartwatch
+687	A tiny computer on your wrist. Its sensor even measures your heartbeat.
+688	Tablet
+689	A flat computer with a big screen and a battery pack.
+690	VR Headset
+691	A headset that shows a virtual world with two screens and sensors.
+692	Delivery Drone
+693	An unmanned delivery drone with a carbon fiber body, camera and sensor.
+694	Server
+695	A data center computer whose two AI chips never rest.
+696	Rocket
+697	A rocket that pierces the sky with 4 thrusters. Load it with a payload on a Launch Pad to fire it into space.
+698	Mars Rover
+699	A planetary rover with a robot body, AI chip and sensors. Can be sent up on a rocket.
+700	Space Station
+701	A huge space base tying together quantum cores and satellites. The true final masterpiece of this factory!
+702	Launch Pad
+703	Load 1 rocket and 1 payload (satellite, Mars rover or space station) and it launches after a 10-second countdown. Each launch gives Star Shards for Space Tech in the [Upgrade] tab. Needs power.
+704	Space Commander
+705	The commander's space suit of a factory boss who completed the space station.
+706	Satellite assembly
+707	Assembler: glass + plastic → optical fiber
+708	Wearables
+709	Sensor · Smartwatch
+710	Battery Pack · Tablet
+711	Virtual Reality
+712	VR headset assembly
+713	New Materials
+714	Alloy · Carbon Fiber
+715	Delivery drone assembly
+716	Artificial Intelligence
+717	AI Chip · Server
+718	Rocketry
+719	Thruster · Rocket · Launch Pad (launches give Star Shards)
+720	Quantum Computing
+721	Make quantum cores in the precision assembler
+722	Planetary Exploration
+723	Mars rover assembly
+724	The true final masterpiece of this factory
+725	Early Adopter
+726	Deliver a tablet
+727	Data Center
+728	Deliver a server
+729	Data Center Chief
+730	3, 2, 1, Liftoff!
+731	Launch your first rocket
+732	Rocket Scientist
+733	Space Agency
+734	Launch 25 rockets
+735	Space Agency Director
+736	Factory of Stars
+737	Deliver a space station
+738	Galactic Factory Boss
+739	Star Catcher
+740	Collect 100 Star Shards
+741	Star Keeper
+742	Perfectionist
+743	Max out every upgrade
+744	Fuel Efficiency
+745	Basic furnaces and generators use 20% less fuel per level
+746	Bigger Chests
+747	All chests +100 slots
+748	Power Saving
+749	All buildings use 8% less power per level
+750	Power Output
+751	Coal generators and solar panels make 15% more power per level
+752	Deal Negotiation
+753	Special deals come 20% more often and pay +0.2× more per level
+754	Drone Boost
+755	Drones +20% speed, +1 drone per port, +5 items per trip
+756	Space Fabrication
+757	All machines and furnaces craft +5% faster
+758	Space Mining
+759	Drills, pumpjacks and tree farms +5% faster
+760	Antigravity Belts
+761	Belt speed +5%
+762	Space Brand
+763	All sale prices +5%
+764	Orbital Lab
+765	Research speed +10%
+766	Orbital Solar
+767	All power output +10%
+768	Launch successful! Sent {} into space. Star Shards +{}
+769	Not enough Star Shards
+770	<div class="sec" style="margin-top:0">{} Space Tech <span class="money" style="margin-left:auto">{} Star Shards</span></div> <p class="muted" style="font-size:11px;margin:2px 0 6px;line-height:1.5">Launch rockets from a Launch Pad to earn Star Shards. Space Tech has no level limit.</p>
+771	<div class="res"><h4>{} {}<span class="tag">Level {}</span></h4><p>{}</p> <div class="row"><span class="muted">Now +{}%</span> <span class="btn sm {}" style="margin-left:auto" data-a="space" data-k="{}">{} {}</span></div></div>
+772	<div class="sec">Upgrades</div>
+773	Star Shards
+774	<span class="muted" style="margin-left:auto">Requires research: {}</span>
+775	 G
+776	<div class="res {}"><h4>{} {}<span class="tag">Level {} / {}</span></h4><p>{}</p> <div class="row"><div class="pips">{}</div>{}</div></div>
+777	<p class="muted" style="font-size:11px;line-height:1.5">From level 6, upgrades also need late-game parts (hub storage first, then inventory).</p>
+778	<div class="g1"><img src="{}">All goals complete!</div><div class="tip"><div>A legendary factory boss who built a space station! Keep launching rockets to grow your Space Tech.</div></div>
+779	<p class="desc warn">The chest is full ({} / {})</p>
+780	<div class="row"><span class="lbl">Rocket</span>{}</div> <div class="row"><span class="lbl">Payload</span>{}</div>
+781	 <span class="money">(Star Shards +{})</span>
+782	<div class="row"><span class="lbl">Status</span><b class="money">Liftoff!</b></div>
+783	<div class="row"><span class="lbl">Launch in</span><div class="pbar"><i style="width:{}%;background:#e43b44"></i></div><span class="muted">{}s</span></div>
+784	<div class="row"><span class="lbl">Rewards</span>{}</div> <div class="row"><span class="lbl">Record</span><span>{} launches · {} Star Shards</span></div> <p class="desc">Put in 1 rocket and 1 payload by belt or by hand and it launches {}s later. Spend Star Shards in [Upgrade] → Space Tech.</p>
+785	<div class="row"><span class="btn sm" data-a="take">Take all</span></div>
+786	<div class="row"><span class="lbl">Amount</span><input class="num" type="number" min="1" max="{}" value="{}" id="wantN"><span class="btn sm" data-a="wantN">Apply</span><span class="muted">keep stocked</span></div>
+787	<div class="row"><span class="lbl">Storage</span><div class="grid">{}</div></div> <div class="row"><span class="lbl"></span><span class="muted">{} / {}</span></div> <div class="row"><span class="lbl">Output</span><span class="btn sm {}" data-a="chestOut">{}</span></div>
+788	All goals complete. A legendary factory boss who built a space station! Now launch rockets and grow your Space Tech forever.

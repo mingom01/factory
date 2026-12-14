@@ -1,0 +1,17 @@
+{
+  "name": "factory",
+  "productName": "Factory",
+  "version": "1.0.0",
+  "description": "Pixel factory automation game",
+  "main": "electron/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build": "node electron/build.js"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.0",
+    "acorn": "^8.19.0",
+    "electron": "^45.0.0"
+  }
+}
